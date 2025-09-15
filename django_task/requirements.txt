@@ -1,0 +1,4 @@
+Django>=4.2,<5
+pandas>=2.0
+djangorestframework>=3.14
+#these are the main dependencies used in the task.
